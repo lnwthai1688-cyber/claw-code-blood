@@ -1,0 +1,5 @@
+Package {
+    name: "claw_code_blood"
+    version: "0.1.0"
+    entry: "claw_code_blood.main"
+}
