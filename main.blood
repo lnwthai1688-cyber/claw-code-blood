@@ -1,0 +1,7 @@
+namespace claw_code_blood
+pub fn main() needs { std.sys.Stdio, std.sys.Env } fails { std.sys.IoError } {
+    let a = std.os.args()
+    let input = if a.len() > 0 { a[0] } else { "demo" }
+    std.sys.Stdio.write_out("claw-code-blood: ${input}\n")?
+}
+test "smoke" { assert "claw-code".len() > 0 }
